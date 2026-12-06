@@ -1,9 +1,7 @@
 ## Yet another SIP003 plugin for shadowsocks, based on [V2Ray](https://github.com/v2fly/v2ray-core)
 
-[![CircleCI](https://circleci.com/gh/shadowsocks/v2ray-plugin.svg?style=shield)](https://circleci.com/gh/shadowsocks/v2ray-plugin)
 [![Releases](https://img.shields.io/github/downloads/shadowsocks/v2ray-plugin/total.svg)](https://github.com/shadowsocks/v2ray-plugin/releases)
-[![Language: Go](https://img.shields.io/badge/go-1.25+-blue.svg)](https://github.com/shadowsocks/v2ray-plugin/search?l=go)
-[![Go Report Card](https://goreportcard.com/badge/github.com/shadowsocks/v2ray-plugin)](https://goreportcard.com/report/github.com/shadowsocks/v2ray-plugin)
+[![Language: Go](https://img.shields.io/badge/go-1.26+-blue.svg)](https://github.com/shadowsocks/v2ray-plugin/search?l=go)
 [![License](https://img.shields.io/github/license/shadowsocks/v2ray-plugin.svg)](LICENSE)
 
 ## Build
@@ -101,3 +99,7 @@ Alternatively, you can specify path to your certificates using option `cert` and
 ### Use `certRaw` to pass certificate
 
 Instead of using `cert` to pass the certificate file, `certRaw` could be used to pass in PEM format certificate, that is the content between `-----BEGIN CERTIFICATE-----` and `-----END CERTIFICATE-----` without the line breaks.
+
+### Enable TCP Fast Open
+
+Add `fast-open` to the plugin options, or use the `-fast-open` command-line flag. The legacy `fastOpen` plugin option remains supported for compatibility.
